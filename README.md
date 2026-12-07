@@ -1,43 +1,88 @@
 <div align="center">
 
-<!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=667eea,764ba2&height=220&section=header&text=Siddharth%20Singhal&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Software%20%26%20AI%2FML%20Engineer&descAlignY=58&descSize=22&animation=fadeIn" width="100%"/>
+# Hey, I'm Siddharth 👋
 
-<!-- TYPING ANIMATION -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=BD93F9&center=true&vCenter=true&width=650&lines=Building+high-throughput+software+systems.;Applying+AI%2FML+to+real+problems.;Shipping+production-ready+infrastructure.;Rigorously+tested+%7C+Scalable+%7C+Reliable." alt="Typing SVG" />
-</a>
+### Software & AI/ML Engineer in the making
 
-<br/><br/>
+I build reliable software, explore applied AI, and enjoy turning
+complex problems into things people can actually use.
 
-<!-- SOCIAL BADGES -->
-<a href="https://www.linkedin.com/in/siddharth-singhal-57243b277/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://github.com/Sidd2465">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://leetcode.com/u/singhalsiddharth250/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-<a href="mailto:siddharthsinghal2465@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+📍 Patiala, India · 🎓 Final-year engineering student at Thapar
 
-<br/><br/>
-
-📍 Patiala, India &nbsp;•&nbsp; 🎓 Final-year B.E. @ Thapar Institute &nbsp;•&nbsp; 💼 Open to New Grad roles
+[LinkedIn](https://www.linkedin.com/in/siddharth-singhal-57243b277/) ·
+[GitHub](https://github.com/Sidd2465) ·
+[LeetCode](https://leetcode.com/u/singhalsiddharth250/) ·
+[Email](mailto:siddharthsinghal2465@gmail.com)
 
 </div>
 
 ---
 
-## 👋 Hi, I'm Siddharth
+## A little about me
 
-```yaml
-name:        Siddharth Singhal
-role:        Software & AI/ML Engineer
-location:    Patiala, India
-focus:       Reliable software systems · Applied AI · Production infrastructure
-status:      Final-year B.E. @ Thapar Institute
-looking_for: Software Engineering (New Grad) · AI/ML Engineering
+I'm a final-year engineering student who enjoys building at the intersection
+of **software systems and AI**. I like working on everything from backend
+services and developer tools to real-time telemetry and machine learning.
+
+I care about writing code that's not just functional, but **tested,
+maintainable, and ready for the real world**.
+
+Currently exploring opportunities in **software engineering and AI/ML**.
+
+## 🛠️ My toolkit
+
+**Languages**  
+`Python` `C++` `SQL` `JavaScript`
+
+**Backend & infrastructure**  
+`FastAPI` `REST APIs` `WebSockets` `Docker` `Linux` `CI/CD`
+
+**AI & data**  
+`RAG` `LLM APIs` `Scikit-learn` `OpenCV` `Pydantic` `Edge ML`
+
+## 🚀 Things I've built
+
+### 🔧 [FixRoute](https://github.com/Sidd2465/fixroute)
+A grounded GenAI troubleshooting engine that turns mobile OS configuration
+faults into actionable recovery plans.
+
+Built with asynchronous FastAPI, semantic caching, structured Pydantic
+validation, and an automated test suite.
+
+### 🚗 [AnantVahana](https://github.com/Sidd2465/anantvahana)
+An AI-powered digital twin for an industrial EV fleet, bringing together
+real-time telemetry, battery monitoring, route optimization, and predictive
+maintenance.
+
+### 🌊 [Oceanos](https://github.com/Sidd2465/oceanos)
+A water-quality monitoring dashboard that streams sensor data and uses
+anomaly detection to flag unusual environmental readings.
+
+## 💼 A bit of experience
+
+I interned at **Siemens Healthineers**, where I worked on a DICOM medical
+imaging resizer and viewer using C++ and Python. I also explored image
+interpolation and contrast enhancement for clinical images.
+
+## 📊 GitHub at a glance
+
+<div align="center">
+
+![Siddharth's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sidd2465&show_icons=true&theme=radical&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sidd2465&layout=compact&theme=radical&hide_border=true)
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's build something interesting 🤝
+
+Always happy to chat about software, AI, projects, or opportunities.
+
+[Say hello via email](mailto:siddharthsinghal2465@gmail.com) ·
+[Connect on LinkedIn](https://www.linkedin.com/in/siddharth-singhal-57243b277/)
+
+</div>
