@@ -13,21 +13,11 @@
 <div align="center">
 <sub>03 — EXPERIENCE</sub>
 
-<h2><em>Where I’ve worked</em></h2></div>
-Medical imaging intern · Siemens Healthineers — 2025
- Built a DICOM medical imaging resizer and viewer in C++ and Python, then explored
-image interpolation and contrast enhancement so clinical images read clearly at a glance.
-C++ Python DICOM Image processing
-
-B.E., Thapar Institute of Engineering & Technology · Patiala, India — 2022 — 2026
- Most of what I know came from shipping projects end to end: designing the API,
-wiring the data, training the model, then writing the tests that keep all of it honest.
-
-<br />
+<h2><em>Where I’ve worked</em></h2></div><table align="center" width="100%"> <tr> <td align="center" valign="top"> <sub><b>2025</b> &nbsp;·&nbsp; INTERNSHIP</sub><br /><br /> <h3><b>Medical imaging intern</b></h3> <sub><b>Siemens Healthineers</b></sub><br /><br /> <sub>Built a DICOM medical imaging resizer and viewer in C++ and Python, then explored<br /> image interpolation and contrast enhancement so clinical images read clearly at a glance.</sub><br /><br /> <sub><code>C++</code> <code>Python</code> <code>DICOM</code> <code>Image processing</code></sub> </td> </tr> <tr><td align="center"><br />&nbsp;<br /></td></tr> <tr> <td align="center" valign="top"> <sub><b>2022 — 2026</b> &nbsp;·&nbsp; EDUCATION</sub><br /><br /> <h3><b>B.E., Thapar Institute of Engineering &amp; Technology</b></h3> <sub><b>Patiala, India</b></sub><br /><br /> <sub>Most of what I know came from shipping projects end to end: designing the API,<br /> wiring the data, training the model, then writing the tests that keep all of it honest.</sub> </td> </tr> </table><br />
 <div align="center">
 <sub>04 — IN THE LAB</sub>
 
-<h2><em>Currently exploring</em></h2><p><sub>The reading list that turns into weekend builds.</sub></p></div><table> <tr><td> <sub><b>01</b></sub>&nbsp;&nbsp; <em><b>Grounded retrieval, not vibes</b></em><br /> <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieval pipelines where every answer cites something real.</sub> </td></tr> <tr><td> <sub><b>02</b></sub>&nbsp;&nbsp; <em><b>Inference at the edge</b></em><br /> <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small models on constrained hardware, where latency is the feature.</sub> </td></tr> <tr><td> <sub><b>03</b></sub>&nbsp;&nbsp; <em><b>Realtime systems</b></em><br /> <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WebSockets, backpressure, and telemetry that survives bad networks.</sub> </td></tr> <tr><td> <sub><b>04</b></sub>&nbsp;&nbsp; <em><b>C++ for performance</b></em><br /> <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Memory, cache lines, and squeezing milliseconds out of imaging code.</sub> </td></tr> </table><br />
+<h2><em>Currently exploring</em></h2><p><sub>The reading list that turns into weekend builds.</sub></p></div><table align="center" width="100%"> <tr><td align="center"> <sub><b>01</b> &nbsp;·&nbsp; </sub><em><b>Grounded retrieval, not vibes</b></em><br /> <sub>Retrieval pipelines where every answer cites something real.</sub> </td></tr> <tr><td align="center"><br /></td></tr> <tr><td align="center"> <sub><b>02</b> &nbsp;·&nbsp; </sub><em><b>Inference at the edge</b></em><br /> <sub>Small models on constrained hardware, where latency is the feature.</sub> </td></tr> <tr><td align="center"><br /></td></tr> <tr><td align="center"> <sub><b>03</b> &nbsp;·&nbsp; </sub><em><b>Realtime systems</b></em><br /> <sub>WebSockets, backpressure, and telemetry that survives bad networks.</sub> </td></tr> <tr><td align="center"><br /></td></tr> <tr><td align="center"> <sub><b>04</b> &nbsp;·&nbsp; </sub><em><b>C++ for performance</b></em><br /> <sub>Memory, cache lines, and squeezing milliseconds out of imaging code.</sub> </td></tr> </table><br />
 <div align="center">
 <sub>05 — BY THE NUMBERS</sub>
 
