@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner(1).png" alt="Siddharth Singhal — software & AI/ML engineer, Patiala, India" width="100%" />
+  <img src="banner (1).png.png" alt="Siddharth Singhal — software & AI/ML engineer, Patiala, India" width="100%" />
 </div>
 
 <br />
