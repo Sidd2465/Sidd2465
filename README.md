@@ -1,88 +1,61 @@
+<div align="center"> <img src="assets/banner.png" alt="Siddharth Singhal — software & AI/ML engineer, Patiala, India" width="100%" /> </div><br /><div align="center">
+<sub>SOFTWARE ENGINEER  ·  AI / ML  ·  THAPAR ’26</sub>
+
+<h1><em>A little about me</em></h1><p> I’m a final-year engineering student who likes building at the intersection of <b>software systems</b> and <b>applied AI</b> — backend services, developer tools, real-time telemetry, and machine learning that has to survive contact with reality. </p><p> I care about code that isn’t just clever, but <b>tested, maintainable, and ready for the real world</b>.<br /> Currently exploring <b>software engineering</b> and <b>AI/ML</b> opportunities. </p><p> <a href="https://www.linkedin.com/in/siddharth-singhal-57243b277/"><img src="https://img.shields.io/badge/LinkedIn-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=89AACC" alt="LinkedIn" /></a> <a href="https://github.com/Sidd2465"><img src="https://img.shields.io/badge/GitHub-1A1A1A?style=for-the-badge&logo=github&logoColor=89AACC" alt="GitHub" /></a> <a href="https://leetcode.com/u/singhalsiddharth250/"><img src="https://img.shields.io/badge/LeetCode-1A1A1A?style=for-the-badge&logo=leetcode&logoColor=89AACC" alt="LeetCode" /></a> <a href="mailto:siddharthsinghal2465@gmail.com"><img src="https://img.shields.io/badge/Email-1A1A1A?style=for-the-badge&logo=gmail&logoColor=89AACC" alt="Email" /></a> </p></div><br />
 <div align="center">
+<sub>01 — SELECTED WORK</sub>
 
-# Hey, I'm Siddharth 👋
-
-### Software & AI/ML Engineer in the making
-
-I build reliable software, explore applied AI, and enjoy turning
-complex problems into things people can actually use.
-
-📍 Patiala, India · 🎓 Final-year engineering student at Thapar
-
-[LinkedIn](https://www.linkedin.com/in/siddharth-singhal-57243b277/) ·
-[GitHub](https://github.com/Sidd2465) ·
-[LeetCode](https://leetcode.com/u/singhalsiddharth250/) ·
-[Email](mailto:siddharthsinghal2465@gmail.com)
-
-</div>
-
----
-
-## A little about me
-
-I'm a final-year engineering student who enjoys building at the intersection
-of **software systems and AI**. I like working on everything from backend
-services and developer tools to real-time telemetry and machine learning.
-
-I care about writing code that's not just functional, but **tested,
-maintainable, and ready for the real world**.
-
-Currently exploring opportunities in **software engineering and AI/ML**.
-
-## 🛠️ My toolkit
-
-**Languages**  
-`Python` `C++` `SQL` `JavaScript`
-
-**Backend & infrastructure**  
-`FastAPI` `REST APIs` `WebSockets` `Docker` `Linux` `CI/CD`
-
-**AI & data**  
-`RAG` `LLM APIs` `Scikit-learn` `OpenCV` `Pydantic` `Edge ML`
-
-## 🚀 Things I've built
-
-### 🔧 [FixRoute](https://github.com/Sidd2465/fixroute)
-A grounded GenAI troubleshooting engine that turns mobile OS configuration
-faults into actionable recovery plans.
-
-Built with asynchronous FastAPI, semantic caching, structured Pydantic
-validation, and an automated test suite.
-
-### 🚗 [AnantVahana](https://github.com/Sidd2465/anantvahana)
-An AI-powered digital twin for an industrial EV fleet, bringing together
-real-time telemetry, battery monitoring, route optimization, and predictive
-maintenance.
-
-### 🌊 [Oceanos](https://github.com/Sidd2465/oceanos)
-A water-quality monitoring dashboard that streams sensor data and uses
-anomaly detection to flag unusual environmental readings.
-
-## 💼 A bit of experience
-
-I interned at **Siemens Healthineers**, where I worked on a DICOM medical
-imaging resizer and viewer using C++ and Python. I also explored image
-interpolation and contrast enhancement for clinical images.
-
-## 📊 GitHub at a glance
-
+<h2><em>Featured projects</em></h2><p><sub>Things I’ve taken from a rough idea to something people can actually run.</sub></p></div><table> <tr> <td width="50%" valign="top"> <a href="https://github.com/Sidd2465/fixroute"> <img src="assets/card-fixroute.jpg" alt="FixRoute — grounded GenAI troubleshooting engine" width="100%" /> </a> </td> <td width="50%" valign="top"> <a href="https://github.com/Sidd2465/anantvahana"> <img src="assets/card-anantvahana.jpg" alt="AnantVahana — AI digital twin for an industrial EV fleet" width="100%" /> </a> </td> </tr> <tr> <td width="50%" valign="top"> <a href="https://github.com/Sidd2465/oceanos"> <img src="assets/card-oceanos.jpg" alt="Oceanos — water-quality monitoring dashboard" width="100%" /> </a> </td> <td width="50%" valign="top"> <a href="mailto:siddharthsinghal2465@gmail.com"> <img src="assets/card-cta.png" alt="Something new, maybe with you? Start a conversation" width="100%" /> </a> </td> </tr> </table><div align="center"> <a href="https://github.com/Sidd2465?tab=repositories"><b>Browse all repositories ↗</b></a> </div><br />
 <div align="center">
+<sub>02 — TOOLKIT</sub>
 
-![Siddharth's GitHub stats](https://github-readme-stats.vercel.app/api?username=Sidd2465&show_icons=true&theme=radical&hide_border=true)
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sidd2465&layout=compact&theme=radical&hide_border=true)
-
-</div>
-
----
-
+<h2><em>What I build with</em></h2></div><table> <tr> <td width="33%" valign="top" align="center"> <sub><b>LANGUAGES</b></sub><br /><br /> <code>Python</code> <code>C++</code><br /> <code>SQL</code> <code>JavaScript</code> <code>TypeScript</code> </td> <td width="33%" valign="top" align="center"> <sub><b>BACKEND &amp; INFRA</b></sub><br /><br /> <code>FastAPI</code> <code>REST APIs</code> <code>WebSockets</code><br /> <code>Docker</code> <code>Linux</code> <code>CI/CD</code> <code>Git</code> </td> <td width="33%" valign="top" align="center"> <sub><b>AI &amp; DATA</b></sub><br /><br /> <code>RAG</code> <code>LLM APIs</code> <code>Pydantic</code><br /> <code>Scikit-learn</code> <code>OpenCV</code> <code>Edge ML</code> </td> </tr> </table><br /><div align="center"> <sub><em>“Code that’s tested, maintainable, and ready for the real world.”</em></sub><br /> <sub>Typed boundaries, an automated test suite, and a README someone else could follow.</sub> </div><br />
 <div align="center">
+<sub>03 — EXPERIENCE</sub>
 
-### Let's build something interesting 🤝
+<h2><em>Where I’ve worked</em></h2></div>
+Medical imaging intern · Siemens Healthineers — 2025
+ Built a DICOM medical imaging resizer and viewer in C++ and Python, then explored
+image interpolation and contrast enhancement so clinical images read clearly at a glance.
+C++ Python DICOM Image processing
 
-Always happy to chat about software, AI, projects, or opportunities.
+B.E., Thapar Institute of Engineering & Technology · Patiala, India — 2022 — 2026
+ Most of what I know came from shipping projects end to end: designing the API,
+wiring the data, training the model, then writing the tests that keep all of it honest.
 
-[Say hello via email](mailto:siddharthsinghal2465@gmail.com) ·
-[Connect on LinkedIn](https://www.linkedin.com/in/siddharth-singhal-57243b277/)
+<br />
+<div align="center">
+<sub>04 — IN THE LAB</sub>
+
+<h2><em>Currently exploring</em></h2><p><sub>The reading list that turns into weekend builds.</sub></p></div><table> <tr><td> <sub><b>01</b></sub>&nbsp;&nbsp; <em><b>Grounded retrieval, not vibes</b></em><br /> <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Retrieval pipelines where every answer cites something real.</sub> </td></tr> <tr><td> <sub><b>02</b></sub>&nbsp;&nbsp; <em><b>Inference at the edge</b></em><br /> <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Small models on constrained hardware, where latency is the feature.</sub> </td></tr> <tr><td> <sub><b>03</b></sub>&nbsp;&nbsp; <em><b>Realtime systems</b></em><br /> <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WebSockets, backpressure, and telemetry that survives bad networks.</sub> </td></tr> <tr><td> <sub><b>04</b></sub>&nbsp;&nbsp; <em><b>C++ for performance</b></em><br /> <sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Memory, cache lines, and squeezing milliseconds out of imaging code.</sub> </td></tr> </table><br />
+<div align="center">
+<sub>05 — BY THE NUMBERS</sub>
+
+<table> <tr> <td align="center" width="33%"><h2><em>2026</em></h2><sub>GRADUATING · THAPAR</sub></td> <td align="center" width="33%"><h2><em>3</em></h2><sub>FEATURED BUILDS</sub></td> <td align="center" width="33%"><h2><em>1</em></h2><sub>INDUSTRY INTERNSHIP</sub></td> </tr> </table></div><br />
+<div align="center">
+<sub>06 — GITHUB AT A GLANCE</sub>
+
+<br /><br />
+
+<img src="https://github-readme-stats.vercel.app/api?username=Sidd2465&show_icons=true&hide_border=true&bg_color=0A0A0A&title_color=89AACC&icon_color=4E85BF&text_color=8A8A8A&ring_color=4E85BF" alt="GitHub stats" height="165" /> &nbsp; <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sidd2465&layout=compact&hide_border=true&bg_color=0A0A0A&title_color=89AACC&text_color=8A8A8A" alt="Top languages" height="165" />
+<br /><br />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sidd2465&hide_border=true&background=0A0A0A&stroke=1F1F1F&ring=4E85BF&fire=89AACC&currStreakLabel=8A8A8A&sideLabels=8A8A8A&currStreakNum=F5F5F5&sideNums=F5F5F5&dates=8A8A8A" alt="GitHub streak" width="620" />
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sidd2465&bg_color=0A0A0A&color=8A8A8A&line=4E85BF&point=89AACC&area=true&hide_border=true&custom_title=Contribution%20graph" alt="Contribution graph" width="100%" /></div><br />
+<div align="center">
+<sub>BUILDING THE FUTURE · OPEN TO SWE &amp; AI/ML ROLES ·</sub>
+
+<h2><em>Let’s build something interesting</em></h2><p><sub>Always happy to talk about software, AI, projects — or a role you think I’d be good at.</sub></p>
+<a href="mailto:siddharthsinghal2465@gmail.com"><img src="https://img.shields.io/badge/siddharthsinghal2465@gmail.com-1A1A1A?style=for-the-badge&logo=gmail&logoColor=F5F5F5" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/siddharth-singhal-57243b277/"><img src="https://img.shields.io/badge/LinkedIn-1A1A1A?style=for-the-badge&logo=linkedin&logoColor=F5F5F5" alt="LinkedIn" /></a>
+
+<br /><br />
+
+<img src="https://img.shields.io/badge/%E2%97%8F%20Available%20for%20opportunities-0A0A0A?style=flat-square&labelColor=0A0A0A&color=0A0A0A" alt="Available for opportunities" />
+<br /><br />
+
+<sub>© 2026 Siddharth Singhal · Patiala, India</sub>
 
 </div>
